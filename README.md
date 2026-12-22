@@ -1,177 +1,44 @@
-<div align="center">
+![Pingo de fone no notebook. No monitor, o veredito da submissão é Accepted.](./assets/estudio.svg)
 
-<h3>🍀</h3>
+# Gabriel Alencar
 
-<a href="https://github.com/Gaalbu">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Gabriel+Albuquerque+Alencar;Interfaces+completas+com+Angular+%26+React;Construindo+APIs+de+impacto;Ferramentas+%C3%BAteis+para+problemas+reais;Sempre+aprendendo+algo+novo&font=Fira+Code&center=true&width=560&height=45&color=E63946&vCenter=true&size=20&pause=1800&background=00000000" alt="Frases em destaque">
-</a>
+[English](./README.en.md) · [LinkedIn](https://www.linkedin.com/in/gabriel-albuquerque-alencar/) · [Portfólio](https://portfolio-gabriel-ruddy.vercel.app/pt)
 
-<p>
-  <img src="https://img.shields.io/badge/Java-C1121F?style=for-the-badge&logo=openjdk&logoColor=e6edf3&labelColor=0d0d0d" alt="Java">
-  <img src="https://img.shields.io/badge/Spring_Boot-C1121F?style=for-the-badge&logo=springboot&logoColor=e6edf3&labelColor=0d0d0d" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/TypeScript-C1121F?style=for-the-badge&logo=typescript&logoColor=e6edf3&labelColor=0d0d0d" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Angular-C1121F?style=for-the-badge&logo=angular&logoColor=e6edf3&labelColor=0d0d0d" alt="Angular">
-</p>
+Sou desenvolvedor **full stack** brasileiro com foco em **backend**. Estudo Ciência da Computação e treino para maratonas de programação.
 
-Construo sistemas que precisam funcionar de verdade: APIs confiáveis,
-interfaces completas e ferramentas úteis para problemas reais.
+Faço estágio na **Tucupy**, onde usei TypeScript para implementar a busca de carros no comparador do Auto Feirão. Antes, no **TRT8**, trabalhei com Java, Spring Boot e Angular no GPREC Nacional, sistema de gestão de precatórios da Justiça do Trabalho.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-C1121F?style=flat-square&logo=linkedin&logoColor=e6edf3&labelColor=0d0d0d)](https://www.linkedin.com/in/gabriel-albuquerque-alencar/)
-[![Portfólio](https://img.shields.io/badge/Portfólio-C1121F?style=flat-square&logo=vercel&logoColor=e6edf3&labelColor=0d0d0d)](https://portfolio-gabriel-ruddy.vercel.app/pt)
-[![GitHub](https://img.shields.io/badge/GitHub-C1121F?style=flat-square&logo=github&logoColor=e6edf3&labelColor=0d0d0d)](https://github.com/Gaalbu)
-![Visitantes](https://komarev.com/ghpvc/?username=Gaalbu&style=flat-square&color=C1121F&labelColor=0d0d0d&label=Visitas+no+perfil)
+## Projetos
 
-</div>
+<img src="./assets/acai.svg" width="26" alt="" align="absmiddle"> **[ACaí](https://acai-maratona.vercel.app)** · [Código](https://github.com/Gaalbu/coderats)<br>
+O ratinho de fone é o Pingo, mascote do app que criei para treinar com amigos. Todo dia o ACaí sugere um problema de programação e confere as submissões no Codeforces e no AtCoder.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:180b0b,50:C1121F,100:180b0b&section=footer" width="100%">
+<img src="./assets/caixa.svg" width="26" alt="" align="absmiddle"> **[De Lá do Pará](https://github.com/Gaalbu/de-la-do-para)** · [Ver teste](https://github.com/Gaalbu/de-la-do-para/blob/0a9b5c5c3f224aebe92d2e19db3168cc582d6fdc/backend/src/test/java/br/com/deladopara/inventory/application/StockReservationIT.java#L166-L198)<br>
+O que acontece quando dois clientes disputam o último item da loja? Escrevi um teste de integração com PostgreSQL para verificar que apenas um consegue reservá-lo.
 
+<img src="./assets/tokidachi.svg" width="26" alt="" align="absmiddle"> **[Tokidachi](https://github.com/Gaalbu/tokidachi)** · [Releases](https://github.com/Gaalbu/tokidachi/releases)<br>
+Criei uma extensão do GNOME Shell para ver os limites do Claude Code e do Codex no desktop Linux. Um coletor em Java alimenta o painel.
 
-## Sobre mim
+<img src="./assets/ponte.svg" width="26" alt="" align="absmiddle"> **[LocalBridge](https://github.com/Gaalbu/LocalBridge)** · [Descoberta](https://github.com/Gaalbu/LocalBridge/blob/b17c436187b42bb836a69698bf037bde118ad3e4/lib/data/network/discovery/lan_discovery.dart#L34-L65)<br>
+Desenvolvi um app em Flutter para enviar arquivos entre Android e Linux pela rede local. Os aparelhos se encontram por mDNS e transferem os arquivos sem passar pela nuvem.
 
-Sou estudante de Ciência da Computação e estagiário no Tribunal Regional do Trabalho da 8ª Região (TRT8). Trabalho principalmente com Java, Spring Boot, TypeScript e Angular, com interesse em construir software bem estruturado, testável e útil. Tenho 3 PRs aceitas no [ai-memory](https://github.com/akitaonrails/ai-memory) (Rust, 8.800+ estrelas) e busco estágio ou vaga júnior em backend e full stack, remoto ou em Belém.
+## Contribuições open source
 
-Fora do trabalho, transformo problemas do dia a dia em projetos: sistemas de rastreio, ferramentas para desenvolvimento e aplicações interativas de aprendizagem.
+- **[TabNews](https://github.com/filipedeschamps/tabnews.com.br/pull/2078)** · Corrigi a indicação de tempo das publicações quando o relógio do dispositivo está errado.
+- **[T3 Code](https://github.com/pingdotgg/t3code/pull/53561)** · Limitei a espera por downloads travados do Homebrew durante atualizações.
+- **[ai-memory](https://github.com/akitaonrails/ai-memory/pull/597)** · Corrigi uma falha na migração no Windows causada por um arquivo que o próprio processo mantinha aberto.
 
-## O que eu construo
+[Outros PRs aceitos](https://github.com/search?q=author%3AGaalbu+is%3Apr+is%3Amerged+is%3Apublic+-user%3AGaalbu&type=pullrequests)
 
-- APIs e sistemas backend com Java e Spring Boot
-- Aplicações full-stack com Angular, React e TypeScript
-- Ferramentas que resolvem problemas reais do cotidiano
-- Sistemas com persistência, mensageria, testes e CI
+## Desafio do Pingo
 
-## Projetos em destaque
+O Pingo tem cinco testes independentes que levam **2, 2, 2, 3 e 3 segundos**. Ele tem duas máquinas e cada uma roda um teste por vez. Dá para terminar tudo em **6 segundos**?
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<details>
+<summary>Ver a resposta</summary>
 
-### [De Lá do Pará](https://github.com/Gaalbu/de-la-do-para)
+**Sim.** Uma máquina roda os dois testes de 3 segundos e a outra roda os três de 2. Se ambas começarem pelos testes de 3 segundos, o último teste só termina aos 7.
 
-![Projeto atual](https://img.shields.io/badge/Projeto_atual-0d0d0d?style=flat-square&color=C1121F)
+<img src="./assets/testes.svg" width="360" alt="A executa 3 + 3 segundos. B executa 2 + 2 + 2 segundos.">
 
-Loja de produtos paraenses com checkout confiável: outbox transacional, consumidores idempotentes, reserva atômica de estoque e conciliação de pagamento (Asaas Sandbox). Monólito modular em Spring Boot com PostgreSQL e Kafka, e vitrine em Angular com SSR. Em desenvolvimento.
-
-`Projeto atual` · `Spring Boot` `Kafka` `PostgreSQL` `Angular SSR`
-
-</td>
-<td width="50%" valign="top">
-
-### [Tokidachi](https://github.com/Gaalbu/tokidachi)
-
-![Ferramenta para desenvolvimento](https://img.shields.io/badge/Ferramenta_para_desenvolvimento-0d0d0d?style=flat-square&color=C1121F)
-
-Extensão para GNOME Shell que exibe janelas de uso do Claude Code e do Codex, usando um coletor em Python e dados de processos locais.
-
-`Ferramenta para desenvolvimento` · `Python` `GNOME Shell`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Algebra Tiles](https://github.com/Gaalbu/algebra-tiles)
-
-![Projeto educacional](https://img.shields.io/badge/Projeto_educacional-0d0d0d?style=flat-square&color=C1121F)
-
-Aplicativo interativo para aprender álgebra com peças e manipulação visual. Inclui drag-and-drop, snap na grade, seleção múltipla, rotação e undo/redo, com suporte a português e inglês.
-
-`Projeto educacional` · `React` `Vite` `TypeScript`
-
-</td>
-<td width="50%" valign="top">
-
-### [ReceitasApi](https://github.com/Gaalbu/ReceitasApi)
-
-![Projeto full-stack](https://img.shields.io/badge/Projeto_full--stack-0d0d0d?style=flat-square&color=C1121F)
-
-Aplicação full-stack de gestão gastronômica com autenticação JWT, Angular SSR, cobertura de testes acima de 70% e análise estática via SonarQube.
-
-`Projeto full-stack` · `Spring Boot` `Angular SSR` `JWT`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [ai-memory (contribuições)](https://github.com/akitaonrails/ai-memory/pulls?q=is%3Apr+author%3AGaalbu+is%3Amerged)
-
-![Open source](https://img.shields.io/badge/Open_source-0d0d0d?style=flat-square&color=C1121F)
-
-Três PRs aceitas em um projeto de memória persistente para agentes de código: correção de um crash exclusivo do Windows na migração para a v2 (lock de arquivo travando o backup) e ajustes nos hooks do Cursor.
-
-`Open source` · `Rust` `Windows` `Hooks`
-
-</td>
-<td width="50%" valign="top">
-
-### [Supply Chain API](https://github.com/Gaalbu/Supply-chain-API)
-
-![Event-driven](https://img.shields.io/badge/Event--driven-0d0d0d?style=flat-square&color=C1121F)
-
-Rastreio de pacotes com eventos assíncronos, filas e trilha de auditoria. Monorepo com API Spring Boot, frontend Angular, PostgreSQL e RabbitMQ.
-
-`Event-driven` · `Spring Boot` `Angular` `RabbitMQ` `PostgreSQL`
-
-</td>
-</tr>
-</table>
-
-## Tecnologias
-
-### Backend
-
-<p>
-  <img src="https://img.shields.io/badge/Java-C1121F?style=flat-square&logo=openjdk&logoColor=e6edf3&labelColor=0d0d0d" alt="Java">
-  <img src="https://img.shields.io/badge/Spring_Boot-C1121F?style=flat-square&logo=springboot&logoColor=e6edf3&labelColor=0d0d0d" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/PostgreSQL-C1121F?style=flat-square&logo=postgresql&logoColor=e6edf3&labelColor=0d0d0d" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/RabbitMQ-C1121F?style=flat-square&logo=rabbitmq&logoColor=e6edf3&labelColor=0d0d0d" alt="RabbitMQ">
-  <img src="https://img.shields.io/badge/Kafka-C1121F?style=flat-square&logo=apachekafka&logoColor=e6edf3&labelColor=0d0d0d" alt="Kafka">
-</p>
-
-### Frontend / Full-stack
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-C1121F?style=flat-square&logo=typescript&logoColor=e6edf3&labelColor=0d0d0d" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Angular-C1121F?style=flat-square&logo=angular&logoColor=e6edf3&labelColor=0d0d0d" alt="Angular">
-  <img src="https://img.shields.io/badge/React-C1121F?style=flat-square&logo=react&logoColor=e6edf3&labelColor=0d0d0d" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-C1121F?style=flat-square&logo=nextdotjs&logoColor=e6edf3&labelColor=0d0d0d" alt="Next.js">
-</p>
-
-### Infraestrutura e ferramentas
-
-<p>
-  <img src="https://img.shields.io/badge/Docker-C1121F?style=flat-square&logo=docker&logoColor=e6edf3&labelColor=0d0d0d" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub_Actions-C1121F?style=flat-square&logo=githubactions&logoColor=e6edf3&labelColor=0d0d0d" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Linux-C1121F?style=flat-square&logo=linux&logoColor=e6edf3&labelColor=0d0d0d" alt="Linux">
-  <img src="https://img.shields.io/badge/Python-C1121F?style=flat-square&logo=python&logoColor=e6edf3&labelColor=0d0d0d" alt="Python">
-  <img src="https://img.shields.io/badge/Flutter-C1121F?style=flat-square&logo=flutter&logoColor=e6edf3&labelColor=0d0d0d" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-C1121F?style=flat-square&logo=dart&logoColor=e6edf3&labelColor=0d0d0d" alt="Dart">
-</p>
-
-## Estatísticas
-
-<div align="center">
-  <img height="160" src="https://github-stats-extended.vercel.app/api?username=Gaalbu&show_icons=true&theme=dark&hide_border=true&title_color=C1121F&icon_color=C1121F&text_color=e6edf3" alt="Estatísticas do GitHub de Gabriel Albuquerque Alencar">
-  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Gaalbu&layout=compact&theme=dark&hide_border=true&title_color=C1121F&text_color=e6edf3" alt="Linguagens mais usadas por Gabriel Albuquerque Alencar">
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Gaalbu&theme=dark&hide_border=true&background=00000000&&count_private_commits=true&ring=C1121F&fire=C1121F&currStreakLabel=C1121F&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=8a8a8a" alt="Streak de contribuições de Gabriel Albuquerque Alencar">
-</div>
-
-## Atualmente
-
-- Estagiário no TRT8, desenvolvendo o GPREC Nacional com Java, Spring Boot e Angular
-- Construindo o De Lá do Pará: checkout confiável com outbox, idempotência e Kafka
-- Contribuindo com open source (ai-memory)
-- Buscando estágio ou vaga júnior em backend e full stack
-
-## Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-C1121F?style=flat-square&logo=linkedin&logoColor=e6edf3&labelColor=0d0d0d)](https://www.linkedin.com/in/gabriel-albuquerque-alencar/)
-[![Portfólio](https://img.shields.io/badge/Portfólio-C1121F?style=flat-square&logo=vercel&logoColor=e6edf3&labelColor=0d0d0d)](https://portfolio-gabriel-ruddy.vercel.app/pt)
-[![GitHub](https://img.shields.io/badge/GitHub-C1121F?style=flat-square&logo=github&logoColor=e6edf3&labelColor=0d0d0d)](https://github.com/Gaalbu)
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:780000,50:C1121F,100:180b0b&section=footer" width="100%">
+</details>

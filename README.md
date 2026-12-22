@@ -2,7 +2,7 @@
 
 # Gabriel Alencar
 
-[English](./README.en.md) · [LinkedIn](https://www.linkedin.com/in/gabriel-albuquerque-alencar/) · [Portfólio](https://portfolio-gabriel-ruddy.vercel.app/pt)
+[English](./README.en.md) · [LinkedIn](https://www.linkedin.com/in/gabriel-albuquerque-alencar/) · [Portfólio](https://GABRIELALENCAR.DEV.BR)
 
 Sou desenvolvedor brasileiro com foco em **full stack**. Estudo Ciência da Computação e treino para maratonas de programação.
 

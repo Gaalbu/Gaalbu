@@ -29,16 +29,3 @@ Desenvolvi um app em Flutter para enviar arquivos entre Android e Linux pela red
 - **[ai-memory](https://github.com/akitaonrails/ai-memory/pull/597)** · Corrigi uma falha na migração no Windows causada por um arquivo que o próprio processo mantinha aberto.
 
 [Outros PRs aceitos](https://github.com/search?q=author%3AGaalbu+is%3Apr+is%3Amerged+is%3Apublic+-user%3AGaalbu&type=pullrequests)
-
-## Desafio do Pingo
-
-O Pingo tem cinco testes independentes que levam **2, 2, 2, 3 e 3 segundos**. Ele tem duas máquinas e cada uma roda um teste por vez. Dá para terminar tudo em **6 segundos**?
-
-<details>
-<summary>Ver a resposta</summary>
-
-**Sim.** Uma máquina roda os dois testes de 3 segundos e a outra roda os três de 2. Se ambas começarem pelos testes de 3 segundos, o último teste só termina aos 7.
-
-<img src="./assets/testes.svg" width="360" alt="A executa 3 + 3 segundos. B executa 2 + 2 + 2 segundos.">
-
-</details>
